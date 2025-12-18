@@ -1,0 +1,32 @@
+# Binaries
+bot
+*.exe
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Session files
+whatsapp_session.*
+
+# QR codes
+qrcode.png
+*.png
+
+# IDE/Editor files
+.claude/
+.codex/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
